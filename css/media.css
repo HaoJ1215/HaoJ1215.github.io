@@ -165,13 +165,50 @@
     display: none;
   }
 }
-/* mobile phone and smart portable devices */
-@media screen and (max-width: 479px) {
-  .archive,
-  .post-list {
-    margin-left: 1rem !important;
-    margin-right: 1rem !important;
-    padding-left: 0.5rem !important;
-    padding-right: 0.5rem !important;
+@media screen and (max-width: 900px) {
+  .main .post-wrap {
+    width: 100%;
+    box-sizing: border-box;
+    padding-inline: 0;
+    overflow-wrap: anywhere;
+  }
+  .main .post-wrap .archive-item-link {
+    white-space: normal;
+    max-width: 100%;
+  }
+  .main .post-wrap .pagination {
+    flex-wrap: wrap;
+  }
+  .main .post-wrap .pagination .page-number {
+    margin-inline: 6px;
+  }
+  .main .post-wrap .post-content > table {
+    display: block;
+    overflow-x: auto;
+    overflow-wrap: normal;
+  }
+}
+@media screen and (max-width: 580px) {
+  .main .post-wrap .post-title {
+    font-size: 1.55em;
+  }
+  .main .post-wrap .post-content {
+    padding: 1rem;
+    text-align: left;
+  }
+  .main .post-wrap .post-content ul,
+  .main .post-wrap .post-content ol {
+    padding-left: 1.35em;
+  }
+  .main .post-wrap .post-content th,
+  .main .post-wrap .post-content td {
+    padding: 5px 8px;
+  }
+  .main .post-wrap .post-content figure.highlight td {
+    padding: 0;
+  }
+  .main .post-wrap .archive-item {
+    padding: 0.8rem 1rem;
+    margin-bottom: 0.8rem;
   }
 }

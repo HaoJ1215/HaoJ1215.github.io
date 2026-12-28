@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <!-- hexo-inject:begin --><!-- hexo-inject:end --><meta charset="UTF-8">
+<meta name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="ie=edge">
+
+    <meta name="author" content="JiangHao">
+
+
+    <meta name="subtitle" content="技术与创意的探索平台">
+
+
+    <meta name="description" content="个人技术博客，分享编程的学习与思考">
+
+
+    <meta name="keywords" content="编程,技术,博客">
+
+
+<title>C++笔记目录 | HaoJ&#39;s Blog</title>
+
+
+
+    <link rel="icon" href="/favicon1.ico">
+
+
+
+
+    <!-- stylesheets list from _config.yml -->
+    
+    <link rel="stylesheet" href="/css/style.css">
+    
+
+
+
+    <!-- scripts list from _config.yml -->
+    
+    <script src="/js/script.js"></script>
+    
+    <script src="/js/tocbot.min.js"></script>
+    
+
+
+
+    
+    
+        
+    
+
+
+<meta name="generator" content="Hexo 7.3.0"><!-- hexo-inject:begin --><!-- hexo-inject:end --></head>
+
+<body>
+    <!-- hexo-inject:begin --><!-- hexo-inject:end --><script>
+        // this function is used to check current theme before page loaded.
+        (() => {
+            const pagebody = document.getElementsByTagName('body')[0]
+
+            function setTheme(status) {
+
+                if (status === 'dark') {
+                    window.sessionStorage.theme = 'dark'
+                    pagebody.classList.add('dark-theme');
+
+                } else if (status === 'light') {
+                    window.sessionStorage.theme = 'light'
+                    pagebody.classList.remove('dark-theme');
+                }
+            };
+
+            setTheme(window.sessionStorage.theme)
+        })();
+    </script>
+
+    <div class="wrapper">
+        <header>
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-header header-logo"><a href="/">HaoJ&#39;s Blog</a></div>
+            <div class="menu navbar-right">
+                
+                <a class="menu-item" href="/archives">Posts</a>
+                
+                <a class="menu-item" href="/tag">Tags</a>
+                
+                <a class="menu-item" href="/about">About</a>
+                
+                
+                <input id="switch_default" type="checkbox" class="switch_default">
+                <label for="switch_default" class="toggleBtn"></label>
+            </div>
+        </div>
+    </nav>
+
+    
+    <nav class="navbar-mobile" id="nav-mobile">
+        <div class="container">
+            <div class="navbar-header">
+                <div>
+                    <a href="/">HaoJ&#39;s Blog</a><a id="mobile-toggle-theme">·&nbsp;Light</a>
+                </div>
+                <div class="menu-toggle" onclick="mobileBtn()">
+                    <svg class="menu-icon" xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"><path fill="currentColor" d="M4.5 17.27q-.213 0-.356-.145T4 16.768t.144-.356t.356-.143h15q.213 0 .356.144q.144.144.144.357t-.144.356t-.356.143zm0-4.77q-.213 0-.356-.144T4 11.999t.144-.356t.356-.143h15q.213 0 .356.144t.144.357t-.144.356t-.356.143zm0-4.77q-.213 0-.356-.143Q4 7.443 4 7.23t.144-.356t.356-.143h15q.213 0 .356.144T20 7.23t-.144.356t-.356.144z"/></svg>
+                    <svg class="close-icon" xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"><!-- Icon from Material Symbols Light by Google - https://github.com/google/material-design-icons/blob/master/LICENSE --><path fill="currentColor" d="m12 12.708l-5.246 5.246q-.14.14-.344.15t-.364-.15t-.16-.354t.16-.354L11.292 12L6.046 6.754q-.14-.14-.15-.344t.15-.364t.354-.16t.354.16L12 11.292l5.246-5.246q.14-.14.345-.15q.203-.01.363.15t.16.354t-.16.354L12.708 12l5.246 5.246q.14.14.15.345q.01.203-.15.363t-.354.16t-.354-.16z"/></svg>
+                </div>
+            </div>
+            <div class="menu" id="mobile-menu">
+                
+                <a class="menu-item" href="/archives">Posts</a>
+                
+                <a class="menu-item" href="/tag">Tags</a>
+                
+                <a class="menu-item" href="/about">About</a>
+                
+            </div>
+        </div>
+    </nav>
+
+</header>
+<script>
+    var mobileBtn = function f() {
+        var toggleMenu = document.getElementsByClassName("menu-toggle")[0];
+        var mobileMenu = document.getElementById("mobile-menu");
+        if (toggleMenu.classList.contains("active")) {
+            toggleMenu.classList.remove("active")
+            mobileMenu.classList.remove("active")
+        } else {
+            toggleMenu.classList.add("active")
+            mobileMenu.classList.add("active")
+        }
+    }
+</script>
+            <div class="main">
+                <div class="container">
+    <article class="post-wrap page">
+        
+        <h2 class="post-title">C++笔记目录</h2>
+        
+        <section class="post-content">
+            <h2 id="指针、引用和字符串"><a href="#指针、引用和字符串" class="headerlink" title="指针、引用和字符串"></a>指针、引用和字符串</h2><ul>
+<li><a href="/2025/06/21/CPP-const%E4%BF%AE%E9%A5%B0%E6%8C%87%E9%92%88/" title="const修饰指针">const修饰指针</a></li>
+<li><a href="/2025/06/25/CPP-%E5%BC%95%E7%94%A8%E5%92%8C%E6%8C%87%E9%92%88%E7%9A%84%E5%BC%95%E7%94%A8/" title="引用和指针的引用">引用和指针的引用</a></li>
+<li><a href="/2025/06/30/CPP-%E6%95%B0%E7%BB%84%E6%8C%87%E9%92%88%E5%92%8C%E6%95%B0%E7%BB%84%E5%BC%95%E7%94%A8/" title="数组指针和数组引用">数组指针和数组引用</a></li>
+<li><a href="/2025/07/06/CPP-%E5%AD%97%E7%AC%A6%E8%BE%93%E5%85%A5%E5%92%8C%E5%AD%97%E7%AC%A6%E4%B8%B2%E8%BD%AC%E6%95%B4%E6%95%B0/" title="字符输入和字符串转整数">字符输入和字符串转整数</a></li>
+<li><a href="/2025/07/13/CPP-IPv4%E5%9C%B0%E5%9D%80%E4%B8%8E%E6%95%B4%E6%95%B0%E7%9A%84%E7%9B%B8%E4%BA%92%E8%BD%AC%E6%8D%A2/" title="IPv4地址与整数的相互转换">IPv4地址与整数的相互转换</a></li>
+<li><a href="/2025/07/20/CPP-%E6%8C%87%E9%92%88%E8%87%AA%E5%A2%9E%E5%92%8Cstrcpy%E7%9A%84%E5%AE%9E%E7%8E%B0/" title="指针自增和strcpy的实现">指针自增和strcpy的实现</a></li>
+<li><a href="/2025/07/23/CPP-%E7%BB%9F%E8%AE%A1%E5%AD%97%E7%AC%A6%E4%B8%B2%E4%B8%AD%E5%8D%95%E8%AF%8D%E7%9A%84%E4%B8%AA%E6%95%B0/" title="统计字符串中单词的个数">统计字符串中单词的个数</a></li>
+</ul>
+<h2 id="函数调用和作用域"><a href="#函数调用和作用域" class="headerlink" title="函数调用和作用域"></a>函数调用和作用域</h2><ul>
+<li><a href="/2025/07/27/CPP-%E8%BF%94%E5%9B%9E%E5%80%BC%E5%92%8C%E8%BF%94%E5%9B%9E%E5%BC%95%E7%94%A8/" title="返回值和返回引用">返回值和返回引用</a></li>
+<li><a href="/2025/08/01/CPP-x86%E5%87%BD%E6%95%B0%E8%B0%83%E7%94%A8%E4%B8%8E%E6%A0%88%E5%B8%A7/" title="x86函数调用与栈帧">x86函数调用与栈帧</a></li>
+<li><a href="/2025/08/14/CPP-%E5%86%85%E8%81%94%E5%87%BD%E6%95%B0%E5%92%8C%E5%AE%8F/" title="内联函数和宏">内联函数和宏</a></li>
+<li><a href="/2025/08/20/CPP-%E9%BB%98%E8%AE%A4%E5%8F%82%E6%95%B0%E4%B8%8E%E5%87%BD%E6%95%B0%E9%87%8D%E8%BD%BD/" title="默认参数与函数重载">默认参数与函数重载</a></li>
+<li><a href="/2025/08/26/CPP-%E5%B1%80%E9%83%A8%E9%9D%99%E6%80%81%E5%8F%98%E9%87%8F%E5%92%8C%E5%91%BD%E5%90%8D%E7%A9%BA%E9%97%B4/" title="局部静态变量和命名空间">局部静态变量和命名空间</a></li>
+<li><a href="/2025/09/06/CPP-%E5%87%BD%E6%95%B0%E6%A8%A1%E6%9D%BF%E4%B8%8E%E5%AE%9E%E5%8F%82%E6%8E%A8%E5%AF%BC/" title="函数模板与实参推导">函数模板与实参推导</a></li>
+</ul>
+<h2 id="类型推导和内存分配"><a href="#类型推导和内存分配" class="headerlink" title="类型推导和内存分配"></a>类型推导和内存分配</h2><ul>
+<li><a href="/2025/09/14/CPP-auto%E5%92%8Cdecltype/" title="auto和decltype">auto和decltype</a></li>
+<li><a href="/2025/09/17/CPP-%E5%87%BD%E6%95%B0%E6%8C%87%E9%92%88%E5%92%8Cnullptr/" title="函数指针和nullptr">函数指针和nullptr</a></li>
+<li><a href="/2025/09/27/CPP-new%E5%92%8Cmalloc/" title="new和malloc">new和malloc</a></li>
+<li><a href="/2025/10/03/CPP-%E6%9C%89%E7%AC%A6%E5%8F%B7%E6%95%B0%E5%92%8C%E6%97%A0%E7%AC%A6%E5%8F%B7%E6%95%B0%E6%AF%94%E8%BE%83/" title="有符号数和无符号数比较">有符号数和无符号数比较</a></li>
+</ul>
+<h2 id="类和对象"><a href="#类和对象" class="headerlink" title="类和对象"></a>类和对象</h2><ul>
+<li><a href="/2025/10/12/CPP-%E5%B0%81%E8%A3%85%E4%B8%8Ethis%E6%8C%87%E9%92%88/" title="封装与this指针">封装与this指针</a></li>
+<li><a href="/2025/10/15/CPP-%E6%97%A5%E6%9C%9F%E7%B1%BB%E7%9A%84%E6%9E%84%E9%80%A0%E5%92%8C%E6%9E%90%E6%9E%84/" title="日期类的构造和析构">日期类的构造和析构</a></li>
+<li><a href="/2025/10/29/CPP-MyString%E7%9A%84%E6%B7%B1%E6%8B%B7%E8%B4%9D%E5%92%8C%E8%B5%8B%E5%80%BC/" title="MyString的深拷贝和赋值">MyString的深拷贝和赋值</a></li>
+<li><a href="/2025/11/01/CPP-std-move%E5%92%8C%E7%A7%BB%E5%8A%A8%E6%9E%84%E9%80%A0/" title="std::move和移动构造">std::move和移动构造</a></li>
+<li><a href="/2025/11/08/CPP-MyString%E7%9A%84%E5%8A%A0%E6%B3%95%E9%87%8D%E8%BD%BD/" title="MyString的加法重载">MyString的加法重载</a></li>
+<li><a href="/2025/11/19/CPP-MyString%E7%9A%84%E5%86%99%E6%97%B6%E6%8B%B7%E8%B4%9D/" title="MyString的写时拷贝">MyString的写时拷贝</a></li>
+<li><a href="/2025/11/24/CPP-MyString%E8%BF%BD%E5%8A%A0%E5%92%8C%E6%89%A9%E5%AE%B9/" title="MyString追加和扩容">MyString追加和扩容</a></li>
+</ul>
+<h2 id="运算符重载与静态成员"><a href="#运算符重载与静态成员" class="headerlink" title="运算符重载与静态成员"></a>运算符重载与静态成员</h2><ul>
+<li><a href="/2025/11/29/CPP-%E5%89%8D%E7%BD%AE%E5%92%8C%E5%90%8E%E7%BD%AE%E8%87%AA%E5%A2%9E%E7%9A%84%E9%87%8D%E8%BD%BD/" title="前置和后置自增的重载">前置和后置自增的重载</a></li>
+<li><a href="/2025/12/07/CPP-%E7%B1%BB%E5%9E%8B%E8%BD%AC%E6%8D%A2%E5%92%8C%E5%8F%8B%E5%85%83%E5%87%BD%E6%95%B0/" title="类型转换和友元函数">类型转换和友元函数</a></li>
+<li><a href="/2025/12/14/CPP-%E7%B1%BB%E7%9A%84%E9%9D%99%E6%80%81%E6%88%90%E5%91%98%E5%92%8C%E6%A8%A1%E6%9D%BF%E5%AE%9E%E4%BE%8B/" title="类的静态成员和模板实例">类的静态成员和模板实例</a></li>
+<li><a href="/2025/12/20/CPP-%E5%B1%80%E9%83%A8%E9%9D%99%E6%80%81%E5%AF%B9%E8%B1%A1%E5%AE%9E%E7%8E%B0%E5%8D%95%E4%BE%8B/" title="局部静态对象实现单例">局部静态对象实现单例</a></li>
+</ul>
+<h2 id="继承与多态"><a href="#继承与多态" class="headerlink" title="继承与多态"></a>继承与多态</h2><ul>
+<li><a href="/2025/12/28/CPP-%E7%BB%A7%E6%89%BF%E6%96%B9%E5%BC%8F%E4%B8%8E%E8%AE%BF%E9%97%AE%E6%9D%83%E9%99%90/" title="继承方式与访问权限">继承方式与访问权限</a></li>
+<li><a href="/2026/01/10/CPP-%E8%B5%8B%E5%80%BC%E5%85%BC%E5%AE%B9%E4%B8%8E%E5%AF%B9%E8%B1%A1%E5%88%87%E7%89%87/" title="赋值兼容与对象切片">赋值兼容与对象切片</a></li>
+<li><a href="/2026/01/18/CPP-%E8%8F%B1%E5%BD%A2%E7%BB%A7%E6%89%BF%E5%92%8C%E8%99%9A%E7%BB%A7%E6%89%BF/" title="菱形继承和虚继承">菱形继承和虚继承</a></li>
+<li><a href="/2026/01/24/CPP-%E9%87%8D%E8%BD%BD%E3%80%81%E9%9A%90%E8%97%8F%E4%B8%8E%E8%99%9A%E5%87%BD%E6%95%B0%E8%A6%86%E7%9B%96/" title="重载、隐藏与虚函数覆盖">重载、隐藏与虚函数覆盖</a></li>
+<li><a href="/2026/02/07/CPP-%E6%9E%84%E9%80%A0%E5%92%8C%E6%9E%90%E6%9E%84%E4%B8%AD%E7%9A%84%E8%99%9A%E5%87%BD%E6%95%B0%E8%B0%83%E7%94%A8/" title="构造和析构中的虚函数调用">构造和析构中的虚函数调用</a></li>
+<li><a href="/2026/02/14/CPP-%E7%BA%AF%E8%99%9A%E5%87%BD%E6%95%B0%E4%B8%8E%E6%8A%BD%E8%B1%A1%E7%B1%BB/" title="纯虚函数与抽象类">纯虚函数与抽象类</a></li>
+<li><a href="/2026/02/25/CPP-C++%E7%B1%BB%E5%9E%8B%E8%BD%AC%E6%8D%A2%E4%B8%8ERTTI/" title="C++类型转换与RTTI">C++类型转换与RTTI</a></li>
+</ul>
+<h2 id="日志与顺序容器"><a href="#日志与顺序容器" class="headerlink" title="日志与顺序容器"></a>日志与顺序容器</h2><ul>
+<li><a href="/2026/03/23/CPP-%E6%97%A5%E5%BF%97%E6%97%B6%E9%97%B4%E6%88%B3%E5%92%8C%E8%B0%83%E7%94%A8%E4%BD%8D%E7%BD%AE/" title="日志时间戳和调用位置">日志时间戳和调用位置</a></li>
+<li><a href="/2026/04/24/CPP-vector%E7%9A%84%E9%81%8D%E5%8E%86%E5%92%8C%E4%B8%8B%E6%A0%87%E8%AE%BF%E9%97%AE/" title="vector的遍历和下标访问">vector的遍历和下标访问</a></li>
+<li><a href="/2026/05/17/CPP-vector%E7%9A%84%E5%AE%B9%E9%87%8F%E5%92%8C%E6%89%A9%E5%AE%B9/" title="vector的容量和扩容">vector的容量和扩容</a></li>
+<li><a href="/2026/06/04/CPP-vector%E6%8F%92%E5%85%A5%E5%92%8C%E8%BF%AD%E4%BB%A3%E5%99%A8%E5%A4%B1%E6%95%88/" title="vector插入和迭代器失效">vector插入和迭代器失效</a></li>
+<li><a href="/2026/06/20/CPP-vector%E7%9A%84%E6%8B%B7%E8%B4%9D%E4%B8%8E%E5%B8%83%E5%B0%94%E5%85%83%E7%B4%A0%E7%9A%84%E4%B8%8B%E6%A0%87/" title="vector的拷贝与布尔元素的下标">vector的拷贝与布尔元素的下标</a></li>
+<li><a href="/2026/07/05/CPP-deque%E7%9A%84%E5%88%86%E6%AE%B5%E5%AD%98%E5%82%A8/" title="deque的分段存储">deque的分段存储</a></li>
+<li><a href="/2026/07/21/CPP-array%E5%92%8Clist%E7%9A%84%E4%BD%BF%E7%94%A8/" title="array和list的使用">array和list的使用</a></li>
+</ul>
+<h2 id="关联容器和一致性哈希"><a href="#关联容器和一致性哈希" class="headerlink" title="关联容器和一致性哈希"></a>关联容器和一致性哈希</h2><ul>
+<li><a href="/2026/08/09/CPP-map%E7%9A%84%E6%8F%92%E5%85%A5%E5%92%8C%E6%9F%A5%E6%89%BE/" title="map的插入和查找">map的插入和查找</a></li>
+<li><a href="/2026/08/30/CPP-lower_bound%E5%92%8Cupper_bound/" title="lower_bound和upper_bound">lower_bound和upper_bound</a></li>
+<li><a href="/2026/09/17/CPP-set%E5%8E%BB%E9%87%8D%E4%B8%8E%E5%93%88%E5%B8%8C%E8%A1%A8%E6%9F%A5%E6%89%BE/" title="set去重与哈希表查找">set去重与哈希表查找</a></li>
+<li><a href="/2026/10/06/CPP-%E4%B8%80%E8%87%B4%E6%80%A7%E5%93%88%E5%B8%8C%E5%92%8C%E8%99%9A%E6%8B%9F%E8%8A%82%E7%82%B9/" title="一致性哈希和虚拟节点">一致性哈希和虚拟节点</a></li>
+</ul>
+<h2 id="容器适配器和算法"><a href="#容器适配器和算法" class="headerlink" title="容器适配器和算法"></a>容器适配器和算法</h2><ul>
+<li><a href="/2026/10/23/CPP-stack%E5%92%8Cqueue/" title="stack和queue">stack和queue</a></li>
+<li><a href="/2026/11/06/CPP-priority_queue%E4%B8%8E%E4%BB%BF%E5%87%BD%E6%95%B0/" title="priority_queue与仿函数">priority_queue与仿函数</a></li>
+<li><a href="/2026/11/25/CPP-Lambda%E8%A1%A8%E8%BE%BE%E5%BC%8F%E7%9A%84%E6%8D%95%E8%8E%B7/" title="Lambda表达式的捕获">Lambda表达式的捕获</a></li>
+<li><a href="/2026/12/14/CPP-remove%E5%92%8Cerase/" title="remove和erase">remove和erase</a></li>
+</ul>
+
+        </section>
+    </article>
+</div>
+
+            </div>
+            <footer id="footer" class="footer">
+    <div class="copyright">
+        <span>© JiangHao | Powered by <a href="https://hexo.io" target="_blank">Hexo</a> & <a href="https://github.com/Siricee/hexo-theme-Chic" target="_blank">Chic</a></span>
+    </div>
+</footer>
+
+    </div><!-- hexo-inject:begin --><!-- hexo-inject:end -->
+</body>
+
+</html>

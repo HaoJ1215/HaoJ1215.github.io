@@ -1711,20 +1711,6 @@ body:not(.dark-theme) .counter-item .counter-number.tags {
   font-weight: 700;
   letter-spacing: -0.6px;
 }
-.home .header-logo a:before,
-.home .navbar-mobile .navbar-header div:first-child a:first-child:before {
-  content: ">_";
-  font: 700 17px/29px Consolas, monospace;
-  display: inline-block;
-  width: 31px;
-  height: 29px;
-  margin-right: 10px;
-  border-radius: 8px;
-  background: var(--blue);
-  text-align: center;
-  color: var(--paper);
-  letter-spacing: -1px;
-}
 .home .navbar {
   height: 72px;
   line-height: 72px;
